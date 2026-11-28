@@ -41,6 +41,12 @@ demonstrated impact on the service will be closed.
 * `hub.iotex.io`: the website, including staking, voting, and rewards
   features
 
+### IoTeX website and docs
+
+* `iotex.io` and `www.iotex.io`: the website, including the blog at
+  `iotex.io/blog`
+* `docs.iotex.io`: the documentation site
+
 More services will be added here over time. If you are unsure whether a
 service is in scope, report it anyway and say so.
 
